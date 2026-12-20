@@ -1,0 +1,22 @@
+{
+  "name": "wow-cd-tracker",
+  "version": "1.0.0",
+  "description": "Suivi des CD d’artisanat et de la valeur des objets à l’HV de WoW Forever (appli web installable).",
+  "scripts": {
+    "dev": "WRANGLER_SEND_METRICS=false wrangler dev --local --test-scheduled",
+    "deploy": "WRANGLER_SEND_METRICS=false wrangler deploy",
+    "check": "tsc -p . && node --check public/app.js && node scripts/check-push.mjs",
+    "vapid": "node scripts/gen-vapid.mjs",
+    "icons": "python3 scripts/make-icons.py public/icons"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261217.1",
+    "typescript": "^7.1.2",
+    "wrangler": "^4.176.0"
+  },
+  "dependencies": {
+    "@block65/webcrypto-web-push": "^2.0.0"
+  },
+  "private": true,
+  "type": "module"
+}

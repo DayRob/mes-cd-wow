@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "wow-cd-tracker",
+  "main": "src/worker.ts",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  // Replace the id with the one `npx wrangler kv namespace create DATA` prints.
+  "kv_namespaces": [{ "binding": "DATA", "id": "REPLACE_WITH_KV_ID" }],
+  // Every minute: send the notifications of the CDs that just became ready.
+  "triggers": { "crons": ["* * * * *"] },
+  "vars": { "VAPID_SUBJECT": "https://wow-cd-tracker.workers.dev" }
+}
