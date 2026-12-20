@@ -1,5 +1,9 @@
 # Mes CD WoW (WoW Forever)
 
+**👉 Ouvrir l’appli : https://dayrob.github.io/mes-cd-wow/**
+
+Sur Android : ouvre ce lien dans Chrome, menu ⋮, puis « Installer l’application ». Sur iPhone : Safari, Partager, « Sur l’écran d’accueil ».
+
 Appli web installable sur téléphone (iPhone et Android) avec deux onglets :
 
 - **Mes actifs** : ce que rapportent tes étoffes lunaires, sels raffinés et barres d’arcanite si tu vends tout au prix du marché, et la courbe de prix de l’hôtel des ventes (prix le plus bas, prix du marché, quantité en vente), objet par objet.
